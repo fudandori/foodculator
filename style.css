@@ -1,0 +1,92 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #eceff1;
+    padding: 20px;
+    color: #2c3e50;
+}
+
+.container {
+    max-width: 950px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.selector-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+}
+
+th {
+    background: #f8f9fa;
+    border-bottom: 2px solid #dee2e6;
+    padding: 10px;
+    text-align: left;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.totals-section {
+    padding: 20px;
+    background: #2c3e50;
+    color: white;
+    border-radius: 8px;
+}
+
+.grid-totals {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.stat label {
+    font-weight: bold;
+    color: #bdc3c7;
+    display: block;
+    font-size: 0.8rem;
+}
+
+.stat span {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.meta-ok {
+    color: #27ae60; /* Un verde esmeralda que no canse la vista */
+    font-weight: 600;
+}
+.over-limit {
+    color: #e74c3c; /* Un rojo vibrante para alertar */
+    font-weight: 700;
+}
+
+.price-stat {
+    grid-column: span 2;
+    border-top: 1px solid #445;
+    padding-top: 10px;
+    text-align: right;
+}
+
+.remove-btn {
+    background: #e74c3c;
+    color: white;
+    border: none;
+    padding: 5px 8px;
+    border-radius: 4px;
+    cursor: pointer;
+}

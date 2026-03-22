@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora Dieta 1500 - 5€/día</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Control de Dieta y Presupuesto</h1>
+
+        <div class="selector-section">
+            <select id="food-select">
+                <option value="">-- Selecciona Alimento --</option>
+            </select>
+            <input type="number" id="amount-input" placeholder="Gramos/ml/uds" min="1">
+            <button id="add-btn">Añadir al Menú</button>
+        </div>
+
+        <div class="menu-section">
+            <table id="menu-table">
+                <thead>
+                    <tr>
+                        <th>Alimento</th>
+                        <th>Cant.</th>
+                        <th>Kcal</th>
+                        <th>Prot</th>
+                        <th>Grasas</th>
+                        <th>G.Sat</th>
+                        <th>Carbs</th>
+                        <th>Azúcar</th>
+                        <th>Precio</th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody id="menu-body"></tbody>
+            </table>
+        </div>
+
+        <div class="totals-section">
+            <h3>Estado del Día (Objetivos Diarios)</h3>
+            <div class="grid-totals">
+                <div class="stat" id="stat-kcal">
+                    <label>Energía:</label> <span id="total-kcal">0</span> / 1500 kcal (<span id="perc-kcal">0</span>%)
+                </div>
+                <div class="stat" id="stat-prot">
+                    <label>Proteína:</label> <span id="total-prot">0</span> / 100g (<span id="perc-prot">0</span>%)
+                </div>
+                <div class="stat" id="stat-grasas">
+                    <label>Grasas Totales:</label> <span id="total-grasas">0</span> / 50g (<span
+                        id="perc-grasas">0</span>%)
+                </div>
+                <div class="stat" id="stat-gsat">
+                    <label>G. Sat:</label> <span id="total-gsat">0</span> / 20g (<span id="perc-gsat">0</span>%)
+                </div>
+                <div class="stat" id="stat-carbs">
+                    <label>Carbs:</label> <span id="total-carbs">0</span> / 150g (<span id="perc-carbs">0</span>%)
+                </div>
+                <div class="stat" id="stat-sugar">
+                    <label>Azúcar:</label> <span id="total-sugar">0</span> / 25g (<span id="perc-sugar">0</span>%)
+                </div>
+                <div class="stat price-stat">
+                    <label>Presupuesto:</label> <span id="total-price">0.00</span> / 5.00 €
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="db.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
