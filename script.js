@@ -116,3 +116,9 @@ function eliminar(id) {
     menuDiario = menuDiario.filter(i => i.id !== id);
     actualizar();
 }
+
+document.getElementById('btn-save-cloud').addEventListener('click', async () => {
+    // Mostramos un feedback visual de "guardando..."
+    await sobrescribirMenuEnFirebase(menuDiario);
+    alert("Cambios guardados en la nube.");
+});
